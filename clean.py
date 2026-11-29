@@ -3,7 +3,19 @@ import pandas as pd
 # 1. Customer ID has 362 missing values.
 # 2. Region has 111 missing values.
 # 3. Unit Price is stored as text instead of a numeric type.
-
+# Reflections:
+#
+# 1. Missing customer IDs and regions were ambiguous.
+# I would need the original customer records to know if
+# those values could be recovered. I kept those rows.
+#
+# 2. My comments explain why I filled missing quantities
+# with the mean, dropped rows missing order IDs or dates,
+# and removed the 9999 placeholder values.
+#
+# 3. The most unexpected observation was that unit_price
+# had a minimum of -1774.99. This could indicate incorrect
+# data entry or an unusual pricing adjustment.
 # Exercise 1: Inspect the dataset
 df = pd.read_csv("data/messy_sales.csv")
 # Exercise 2: Standardize column names
