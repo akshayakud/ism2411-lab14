@@ -18,6 +18,11 @@ import pandas as pd
 # data entry or an unusual pricing adjustment.
 # Exercise 1: Inspect the dataset
 df = pd.read_csv("data/messy_sales.csv")
+print("\nINITIAL DATASET INFO")
+df.info()
+
+print("\nINITIAL MISSING VALUES")
+print(df.isnull().sum())
 # Exercise 2: Standardize column names
 df.columns = df.columns.str.lower().str.replace(" ", "_")
 
